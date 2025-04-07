@@ -43,6 +43,6 @@
 }
 
 # Preserve the entire Kotlin object class (prevents it from being removed/renamed)
--keep class com.web3auth.core.Web3AuthError {
+-keep class com.web3auth.core.types.Web3AuthError {
     *;
 }
